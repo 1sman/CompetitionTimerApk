@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_main">#F7F8FA</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#4B5563</color>
+    <color name="alert_red">#DC2626</color>
+    <color name="panel_bg">#FFFFFF</color>
+    <color name="button_primary">#1D4ED8</color>
+    <color name="button_secondary">#374151</color>
+</resources>
